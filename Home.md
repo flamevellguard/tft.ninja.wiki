@@ -4,5 +4,5 @@
 
 [Non-Functional Requirements Document](https://github.com/flamevellguard/tft.ninja/wiki/Non-Functional-Requirements)
 <br clear="all">
-<img src="https://raw.githubusercontent.com/flamevellguard/grocery/main/images/grocery.png" width="50%">
+<img src="https://raw.githubusercontent.com/flamevellguard/tft.ninja/main/images/use-case-1.png" width="50%">
 
