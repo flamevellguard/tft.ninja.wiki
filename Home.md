@@ -1,1 +1,8 @@
-Welcome to the tft.ninja wiki!
+# Project Documentation for the tft.ninja app
+
+[Functional Requirements Document](https://github.com/flamevellguard/tft.ninja/wiki/Functional-Requirements)
+
+[Non-Functional Requirements Document](https://github.com/flamevellguard/tft.ninja/wiki/Non-Functional-Requirements)
+<br clear="all">
+<img src="https://raw.githubusercontent.com/flamevellguard/grocery/main/images/grocery.png" width="50%">
+
