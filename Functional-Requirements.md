@@ -9,11 +9,22 @@
 | 5 | A user should be able to search for synergies through the app | High     | none     |
 | 6 | A user should be able to search for champions through the app| High     | none     |
 | 7 | A user should be able to enter their gold through the app| High     | none     |
-| 8 | The app should be able to pull current meta from Riot API | High     | none     |
-| 9 | The app should be able to search other players in the current lobby | Med    | none     |
-| 10 | The app should be able to calculate which composition to prioritize | Med     | none  |  
-| 11 | The app should be able to calculate the best item combinations | Med    | none     |
-| 12 | The app should be able to remember user history | Med     | none     |
-| 13 | The app should be able to show proper positioning | Med     | none     |
-| 14 | The app should be able to have the same icons through Riot API | High     | none     |
-| 15 | The app should be able to calculate current interest generated  | Low     | none     |
+| 8 | A user should be able to view the current meta | High     | none     |
+| 9 | A user should be able to view other players' ranks in the current lobby | Med    | none     |
+| 10 | A user should be able to see which composition to prioritize | Med     | none  |  
+| 11 | A user should be able to see the best item combinations | Med    | none     |
+| 12 | A user should be able to view "remember user history" | Med     | none     |
+| 13 | A user should be able to view proper positioning based on composition | Med     | none     |
+| 14 | A user should be able to see the calculated current interest generated  | Low     | none     |
+| 15 | A user should be able to search for item components  | High    | none     |
+| 16 | A user should be able to search for Full items  | High    | none     |
+| 17 | A user should be able to view for "Forced" items  | Med    | none     |
+| 18 | A user should be able to view for "Flex" items  | Med   | none     |
+| 19 | A user should be able to update their game state  | High   | none     |
+| 20 | A user should be select Beginner Compositions through guide creators  | High   | none     |
+| 21 | A user should be select Advanced Compositions through guide creators  | High   | none     |
+| 22 | A beginner user should have to watch the tutorial  | High   | none     |
+
+
+
+
