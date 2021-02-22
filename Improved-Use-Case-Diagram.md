@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/flamevellguard/tft.ninja/main/images/use-case-2.png)
