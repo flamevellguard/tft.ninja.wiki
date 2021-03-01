@@ -24,6 +24,9 @@
 | 20 | A user should be select Beginner Compositions through guide creators  | High   | none     |
 | 21 | A user should be select Advanced Compositions through guide creators  | High   | none     |
 | 22 | A beginner user should have to watch the tutorial  | High   | none     |
+| 23 | A user should be able to Register | High   | none     |
+| 24 | A user should be able to Login | High   | none     |
+| 25 | A user should be able to Logout | High   | none     |
 
 
 
