@@ -1,0 +1,1 @@
+![](https://github.com/flamevellguard/tft.ninja/blob/gh-pages/use_sequence/SelectAdvancedCompUS.png)
