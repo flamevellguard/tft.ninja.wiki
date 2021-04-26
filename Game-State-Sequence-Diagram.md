@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/flamevellguard/tft.ninja/gh-pages/GameState.png)
+![](https://raw.githubusercontent.com/flamevellguard/tft.ninja/gh-pages/use_sequence/UpdateGameStateUS.png)
