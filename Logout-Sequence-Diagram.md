@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/flamevellguard/tft.ninja/gh-pages/Login.png)
+![](https://raw.githubusercontent.com/flamevellguard/tft.ninja/gh-pages/use_sequence/LogoutUS.png)
