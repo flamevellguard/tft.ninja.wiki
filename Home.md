@@ -42,7 +42,11 @@
 
 [Search For Champions Sequence Diagram](https://github.com/flamevellguard/tft.ninja/wiki/Search-For-Champions-Sequence-Diagram)
 
+[Search For Items Sequence Diagram](https://github.com/flamevellguard/tft.ninja/wiki/Search-For-Items-Sequence-Diagram)
+
 [Search Other Players Sequence Diagram](https://github.com/flamevellguard/tft.ninja/wiki/Search-Other-Players-Sequence-Diagram)
+
+[Search For Synergies Sequence Diagram](https://github.com/flamevellguard/tft.ninja/wiki/Search-For-Synergies-Sequence-Diagram)
 
 [Select Advanced Composition Sequence Diagram](https://github.com/flamevellguard/tft.ninja/wiki/Select-Advanced-Composition-Sequence-Diagram)
 
@@ -61,6 +65,9 @@
 [Update Game State Sequence Diagram](https://github.com/flamevellguard/tft.ninja/wiki/Update-Game-State-Sequence-Diagram)
 
 [Watch Tutorial Sequence Diagram](https://github.com/flamevellguard/tft.ninja/wiki/Watch-Tutorial-Sequence-Diagram)
+
+
+
 
 
 
